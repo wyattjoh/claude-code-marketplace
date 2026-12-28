@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.29.0](https://github.com/wyattjoh/claude-code-marketplace/compare/v1.28.0...v1.29.0) (2026-12-28)
+
+
+### Features
+
+* **jmap-mcp:** bump to 0.7.0 ([#83](https://github.com/wyattjoh/claude-code-marketplace/issues/83)) ([3001538](https://github.com/wyattjoh/claude-code-marketplace/commit/30015383b649841491f1acffb166ee63126ca075))
+* **op-remote:** bump to 0.5.4 ([#80](https://github.com/wyattjoh/claude-code-marketplace/issues/80)) ([146af99](https://github.com/wyattjoh/claude-code-marketplace/commit/146af9992da5ea0076b6db8afbfc1f40b392e3a2))
+
+
+### Bug Fixes
+
+* **action:** pin actions/checkout to a commit SHA ([#84](https://github.com/wyattjoh/claude-code-marketplace/issues/84)) ([a1df779](https://github.com/wyattjoh/claude-code-marketplace/commit/a1df779059d99b2b63634e905915fedfae825455))
+
 ## [1.28.0](https://github.com/wyattjoh/claude-code-marketplace/compare/v1.27.0...v1.28.0) (2026-07-14)
 
 
