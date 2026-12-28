@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.30.0](https://github.com/wyattjoh/claude-code-marketplace/compare/v1.29.0...v1.30.0) (2026-12-28)
+
+
+### Features
+
+* **jmap-mcp:** bump to 0.7.1 ([#85](https://github.com/wyattjoh/claude-code-marketplace/issues/85)) ([4a98169](https://github.com/wyattjoh/claude-code-marketplace/commit/4a981690d8e99ba79cd889c77dfe30f71558e27c))
+
 ## [1.29.0](https://github.com/wyattjoh/claude-code-marketplace/compare/v1.28.0...v1.29.0) (2026-12-28)
 
 
