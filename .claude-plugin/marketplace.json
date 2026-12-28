@@ -103,7 +103,7 @@
     {
       "name": "jmap-mcp",
       "description": "MCP server for JMAP email management",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "author": {
         "name": "Wyatt Johnson"
       },
@@ -119,8 +119,8 @@
       "source": {
         "source": "github",
         "repo": "wyattjoh/jmap-mcp",
-        "ref": "jmap-mcp-v0.7.0",
-        "sha": "efc7027e79c458c28d53ba846e049838d576e36e"
+        "ref": "jmap-mcp-v0.7.1",
+        "sha": "7c7b3075a188677d086d7da0f32d3f4612debeae"
       }
     },
     {
